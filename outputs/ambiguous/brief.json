@@ -1,0 +1,157 @@
+{
+  "report": {
+    "role": "Data Engineer",
+    "location": "Bengaluru",
+    "summary": "The Bengaluru Data Engineer sample contains 88 unique job postings. Frequently requested skills include Python, ETL, SQL, and ELT. Salary disclosure is limited to 10 postings, so compensation benchmarks should be treated cautiously.",
+    "insights": [
+      {
+        "finding": "Salary transparency is limited in the current dataset, with only 11.4 percent of postings disclosing compensation.",
+        "confidence": "Medium",
+        "postings_behind": 88,
+        "caveat": "Low disclosure share limits the accuracy of median and middle 50 salary benchmarks."
+      },
+      {
+        "finding": "Hiring activity is led by major enterprise employers such as Schneider Electric, Cisco, Infosys Limited, and Kyndryl.",
+        "confidence": "High",
+        "postings_behind": 88,
+        "caveat": "Market demand is concentrated among established multinational corporations and technology providers."
+      }
+    ],
+    "recommendations": {
+      "suggested_job_title": "Data Engineer",
+      "suggested_salary_band": "INR 750,000 - INR 2,100,000",
+      "top_skills": [
+        "Python",
+        "ETL",
+        "SQL",
+        "ELT",
+        "AWS"
+      ]
+    },
+    "hiring_outlook": "Competitive",
+    "hiring_outlook_reason": "The market features active recruitment volume from major global employers, but salary disclosure is low and top technical skill requirements are specialized, pointing to a competitive hiring environment.",
+    "run_notes": [
+      "Search plan: Data Engineer, Big Data Engineer, Data Pipeline Engineer, ETL Developer, Data Platform Engineer",
+      "Fetched 100 raw results in this pass; 88 unique postings total.",
+      "Final analysis used 88 unique postings after 0 broadening attempt(s).",
+      "What type of engineer do you mean (for example, software, data, civil, or mechanical)?",
+      "30-day recency is omitted because original timestamps were not retained."
+    ]
+  },
+  "analysis": {
+    "total_postings": 88,
+    "postings_created_within_30_days": null,
+    "top_employers": [
+      {
+        "employer": "Schneider Electric",
+        "posting_count": 9
+      },
+      {
+        "employer": "Cisco",
+        "posting_count": 4
+      },
+      {
+        "employer": "Infosys Limited",
+        "posting_count": 4
+      },
+      {
+        "employer": "Kyndryl",
+        "posting_count": 4
+      },
+      {
+        "employer": "Zorba Consulting India",
+        "posting_count": 3
+      },
+      {
+        "employer": "IBM",
+        "posting_count": 3
+      },
+      {
+        "employer": "Amazon",
+        "posting_count": 2
+      },
+      {
+        "employer": "Dell Technologies",
+        "posting_count": 2
+      },
+      {
+        "employer": "ascendion",
+        "posting_count": 2
+      },
+      {
+        "employer": "Natwest Group",
+        "posting_count": 2
+      }
+    ],
+    "salary": {
+      "disclosed_count": 10,
+      "disclosure_share_pct": 11.4,
+      "median": 1625000.0,
+      "middle_50_min": 750000.0,
+      "middle_50_max": 2100000.0
+    },
+    "currency": "INR",
+    "skills": [
+      {
+        "skill": "Python",
+        "posting_count": 16
+      },
+      {
+        "skill": "ETL",
+        "posting_count": 16
+      },
+      {
+        "skill": "SQL",
+        "posting_count": 14
+      },
+      {
+        "skill": "ELT",
+        "posting_count": 10
+      },
+      {
+        "skill": "AWS",
+        "posting_count": 7
+      },
+      {
+        "skill": "Apache Spark",
+        "posting_count": 6
+      },
+      {
+        "skill": "Machine Learning",
+        "posting_count": 5
+      },
+      {
+        "skill": "DBT",
+        "posting_count": 5
+      },
+      {
+        "skill": "Big Data",
+        "posting_count": 5
+      },
+      {
+        "skill": "BigQuery",
+        "posting_count": 5
+      },
+      {
+        "skill": "PySpark",
+        "posting_count": 4
+      },
+      {
+        "skill": "Databricks",
+        "posting_count": 4
+      },
+      {
+        "skill": "PL/SQL",
+        "posting_count": 3
+      },
+      {
+        "skill": "Generative AI",
+        "posting_count": 3
+      },
+      {
+        "skill": "Scala",
+        "posting_count": 3
+      }
+    ]
+  }
+}
